@@ -1,0 +1,122 @@
+
+/* =========================================
+   o.Sensei — Menu lateral (Sidebar)
+   ========================================= */
+
+/* 1. Estrutura principal do menu lateral. */
+.sidebar {
+  width: 260px;
+  min-height: 100vh;
+  padding: 28px 18px;
+
+  display: flex;
+  flex-direction: column;
+
+  background-color: var(--cor-primaria);
+  color: var(--cor-branca);
+}
+
+/* 2. Área de identificação da marca. */
+.sidebar-brand {
+  padding: 0 10px 30px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+/* Nome da plataforma. */
+.sidebar-brand h2 {
+  margin: 0 0 8px;
+  color: var(--cor-branca);
+  font-size: 27px;
+  font-weight: 700;
+}
+
+/* Ponto de destaque da marca. */
+.sidebar-brand h2 span {
+  color: var(--cor-destaque);
+}
+
+/* Slogan abaixo do nome. */
+.sidebar-brand p {
+  margin: 0;
+  color: #bdc9d9;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+/* 3. Área de navegação. */
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 28px;
+}
+
+/* Títulos das seções do menu. */
+.sidebar-label {
+  margin: 18px 10px 8px;
+  color: #91a2b8;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* 4. Botões de navegação. */
+.sidebar-link {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  padding: 12px 14px;
+  border: none;
+  border-radius: 8px;
+
+  background-color: transparent;
+  color: #d8e1ed;
+
+  font-size: 13px;
+  text-align: left;
+
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+/* Ícones utilizados no menu. */
+.sidebar-icon {
+  width: 22px;
+  font-size: 18px;
+  text-align: center;
+}
+
+/* Efeito ao passar o mouse pelos botões. */
+.sidebar-link:hover {
+  background-color: rgba(255, 255, 255, 0.10);
+  color: var(--cor-branca);
+}
+
+/* Indica visualmente a página selecionada. */
+.sidebar-link.active {
+  background-color: var(--cor-secundaria);
+  color: var(--cor-branca);
+  font-weight: 600;
+}
+
+/* 5. Rodapé do menu lateral. */
+.sidebar-footer {
+  margin-top: auto;
+  padding: 20px 10px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+/* Informações do rodapé. */
+.sidebar-footer p {
+  margin: 0 0 5px;
+  color: var(--cor-branca);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.sidebar-footer span {
+  color: #91a2b8;
+  font-size: 10px;
+}
