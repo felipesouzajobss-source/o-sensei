@@ -1,16 +1,74 @@
-# React + Vite
+# o.Sensei
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+**Conectando palavras, aproximando pessoas.**
 
-Currently, two official plugins are available:
+## Sobre o projeto
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+O o.Sensei é uma plataforma web de tradução desenvolvida para facilitar a comunicação entre pessoas que utilizam diferentes idiomas. A proposta é oferecer uma interface intuitiva, organizada e acessível, permitindo realizar traduções e consultar o histórico de atividades.
 
-## React Compiler
+## Funcionalidades
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Tradução de textos entre diferentes idiomas.
+- Seleção dos idiomas de origem e destino.
+- Inversão dos idiomas selecionados.
+- Contagem de caracteres.
+- Cópia do texto traduzido.
+- Histórico de traduções realizadas.
+- Armazenamento local do histórico no navegador.
+- Navegação entre páginas com React Router.
+- Interface responsiva para diferentes dispositivos.
 
-## Expanding the Oxlint configuration
+## Tecnologias utilizadas
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- React
+- Vite
+- JavaScript
+- HTML5
+- CSS3
+- React Router DOM
+- Lucide React
+- API MyMemory
+- LocalStorage
+- Git e GitHub
+
+## API de tradução
+
+O projeto utiliza a API MyMemory para realizar as traduções de textos.
+
+Documentação: https://mymemory.translated.net/doc/spec.php
+
+## Como executar o projeto
+
+1. Clone este repositório:
+
+   `git clone https://github.com/felipesouzajobss-source/o-sensei.git`
+
+2. Acesse a pasta:
+
+   `cd o-sensei`
+
+3. Instale as dependências:
+
+   `npm install`
+
+4. Inicie o servidor de desenvolvimento:
+
+   `npm run dev`
+
+5. Acesse o endereço apresentado no terminal, normalmente:
+
+   `http://localhost:5173`
+
+## Armazenamento de dados
+
+O histórico de traduções é armazenado no LocalStorage do navegador. Dessa forma, os registros permanecem disponíveis após atualizar a página, no mesmo navegador e dispositivo.
+
+## Objetivo acadêmico
+
+Projeto desenvolvido como atividade final do curso de Desenvolvimento Front-end, com o objetivo de aplicar conhecimentos de React, componentes, gerenciamento de estados, navegação, integração com API e responsividade.
+
+## Autor
+
+Desenvolvido como projeto acadêmico individual.
+
+**o.Sensei — Conectando palavras, aproximando pessoas.**
